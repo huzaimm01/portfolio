@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360">
+<style>text{font-family:'JetBrains Mono',ui-monospace,'DejaVu Sans Mono',Menlo,monospace;}</style>
+<rect width="840" height="360" fill="#0b1226"/>
+<rect width="840" height="30" fill="#101a33"/>
+<line x1="0" y1="30" x2="840" y2="30" stroke="#26355c"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f57"/><circle cx="36" cy="15" r="5" fill="#febc2e"/><circle cx="54" cy="15" r="5" fill="#28c840"/>
+<text x="68" y="19" fill="#8b96b8" font-size="12">metrics.json  —  2024 Monza, fuel-corrected lap time</text>
+<text x="40" y="62" fill="#e8eef9" font-size="17" font-weight="600">Mean absolute error, seconds (lower is better)</text>
+<text x="40" y="98" fill="#8b96b8" font-size="14">Mean baseline</text>
+<rect x="40" y="106" width="620" height="32" rx="6" fill="#5b6b8c"/>
+<text x="672" y="128" fill="#e8eef9" font-size="14">0.637 s</text>
+<text x="40" y="168" fill="#8b96b8" font-size="14">Linear regression</text>
+<rect x="40" y="176" width="584" height="32" rx="6" fill="#28c840"/>
+<text x="636" y="198" fill="#e8eef9" font-size="14">0.600 s — lowest</text>
+<text x="40" y="238" fill="#8b96b8" font-size="14">Neural network</text>
+<rect x="40" y="246" width="604" height="32" rx="6" fill="#4a7de0"/>
+<text x="656" y="268" fill="#e8eef9" font-size="14">0.621 s</text>
+<text x="40" y="322" fill="#8b96b8" font-size="13">728 train laps · 199 test laps · split by stint</text>
+</svg>
