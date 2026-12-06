@@ -207,7 +207,7 @@ if (location.pathname.endsWith("/index.html")) {
           if (url?.startsWith('mailto:')) {
             window.location.href = url;
           } else if (url) {
-            window.open(url, '_blank');
+            window.open(url, '_blank', 'noopener');
           }
         });
       });
