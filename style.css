@@ -2082,6 +2082,8 @@ html {
 .tag.solidworks { background: #D32F2F; color: #FFECEC; }
 .tag.rtos { background: #00A896; color: #E6FFFB; }
 .tag.tia { background: #009999; color: #E6FFFF; }
+.tag.pcb { background: #455A64; color: #ECEFF1; }
+.tag.cnc { background: #607D8B; color: #ECEFF1; }
 
 #experience .experience-card {
   /* a real tint (not 3% white) so text behind can't punch through */
